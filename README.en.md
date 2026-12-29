@@ -134,9 +134,16 @@ The spreadsheet images were generated from the sample file.
 
 ![Welcome form](prints/formulario.png)
 
+## Authors
+
+College project developed together by:
+
+- [matheusthsanches](https://github.com/matheusthsanches)
+- [aquimpbgamer12345-cloud](https://github.com/aquimpbgamer12345-cloud)
+
 ## My role
 
-I organized the spreadsheet, structured the records, set up the search by name and phone number, and wrote the instructions for using the sheets. My teammate set up the form and handled the Apps Script automation. We did the planning, the testing and the presentation to the church together.
+I organized the spreadsheet, structured the records, set up the search by name and phone number, and wrote the instructions for using the sheets. My teammate, [aquimpbgamer12345-cloud](https://github.com/aquimpbgamer12345-cloud), set up the form and handled the Apps Script automation. We did the planning, the testing and the presentation to the church together.
 
 ## What I learned
 

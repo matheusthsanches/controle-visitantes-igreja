@@ -122,9 +122,16 @@ As telas da planilha foram geradas a partir do arquivo de exemplo.
 
 ![Formulário](prints/formulario.png)
 
+## Autores
+
+Projeto da faculdade desenvolvido em conjunto por:
+
+- [matheusthsanches](https://github.com/matheusthsanches)
+- [aquimpbgamer12345-cloud](https://github.com/aquimpbgamer12345-cloud)
+
 ## Minha participação
 
-Organizei a planilha, estruturei o cadastro, configurei a busca por nome e telefone e escrevi as orientações de uso das abas. Meu colega de dupla configurou o formulário e cuidou da automação em Apps Script. O planejamento, os testes e a apresentação à igreja foram feitos em conjunto.
+Organizei a planilha, estruturei o cadastro, configurei a busca por nome e telefone e escrevi as orientações de uso das abas. Meu colega de dupla, [aquimpbgamer12345-cloud](https://github.com/aquimpbgamer12345-cloud), configurou o formulário e cuidou da automação em Apps Script. O planejamento, os testes e a apresentação à igreja foram feitos em conjunto.
 
 ## O que aprendi
 
