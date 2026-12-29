@@ -140,18 +140,3 @@ College project developed together by:
 
 - [matheusthsanches](https://github.com/matheusthsanches)
 - [aquimpbgamer12345-cloud](https://github.com/aquimpbgamer12345-cloud)
-
-## My role
-
-I organized the spreadsheet, structured the records, set up the search by name and phone number, and wrote the instructions for using the sheets. My teammate, [aquimpbgamer12345-cloud](https://github.com/aquimpbgamer12345-cloud), set up the form and handled the Apps Script automation. We did the planning, the testing and the presentation to the church together.
-
-## What I learned
-
-- **Choose carefully what identifies each record.** In testing, using the phone number merged members of the same family into one record. We switched to the full name.
-- **Test with data that resembles real use.** That is how we noticed old rows inflating the attendance count.
-- **Take care of personal data from the start.** The form explains why the data is collected and requires consent.
-
-## Next steps
-
-- Publish the Apps Script code.
-- Handle abbreviated or misspelled names, which can currently create a second record.

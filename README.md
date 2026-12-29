@@ -128,18 +128,3 @@ Projeto da faculdade desenvolvido em conjunto por:
 
 - [matheusthsanches](https://github.com/matheusthsanches)
 - [aquimpbgamer12345-cloud](https://github.com/aquimpbgamer12345-cloud)
-
-## Minha participação
-
-Organizei a planilha, estruturei o cadastro, configurei a busca por nome e telefone e escrevi as orientações de uso das abas. Meu colega de dupla, [aquimpbgamer12345-cloud](https://github.com/aquimpbgamer12345-cloud), configurou o formulário e cuidou da automação em Apps Script. O planejamento, os testes e a apresentação à igreja foram feitos em conjunto.
-
-## O que aprendi
-
-- **Escolher bem o que identifica cada registro.** Nos testes, usar o telefone juntava pessoas da mesma família em um só cadastro. Passamos a usar o nome completo.
-- **Testar com dados que imitam o uso real.** Foi assim que vimos linhas antigas aumentando a contagem de presenças.
-- **Cuidar dos dados pessoais desde o começo.** O formulário explica a finalidade dos dados e exige autorização.
-
-## Próximos passos
-
-- Publicar o código do Apps Script.
-- Tratar nomes abreviados ou com erro de digitação, que hoje podem gerar um segundo cadastro.
